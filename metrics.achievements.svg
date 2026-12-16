@@ -27,7 +27,7 @@
 <rect x="584" y="74" width="268" height="74" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="584" y="74" width="4" height="74" rx="2" fill="#B59151"/>
 <text x="600" y="104" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Forker</text>
-<text x="600" y="124" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">40 · forks received</text>
+<text x="600" y="124" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">41 · forks received</text>
 <rect x="810" y="88" width="30" height="24" rx="12" fill="#FFD576" stroke="#B59151"/>
 <text x="825" y="105" text-anchor="middle" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#B59151">A</text>
 </g>
@@ -51,7 +51,7 @@
 <rect x="584" y="164" width="268" height="74" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="584" y="164" width="4" height="74" rx="2" fill="#EB355E"/>
 <text x="600" y="194" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Issue Solver</text>
-<text x="600" y="214" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">1,790 · issues closed</text>
+<text x="600" y="214" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">1,792 · issues closed</text>
 <rect x="810" y="178" width="30" height="24" rx="12" fill="#731237" stroke="#EB355E"/>
 <text x="825" y="195" text-anchor="middle" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#EB355E">S</text>
 </g>
@@ -67,7 +67,7 @@
 <rect x="300" y="254" width="268" height="74" rx="10" fill="#161b22" stroke="#30363d"/>
 <rect x="300" y="254" width="4" height="74" rx="2" fill="#EB355E"/>
 <text x="316" y="284" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Merger</text>
-<text x="316" y="304" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">2,000 · PRs merged</text>
+<text x="316" y="304" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="12" fill="#8b949e">2,001 · PRs merged</text>
 <rect x="526" y="268" width="30" height="24" rx="12" fill="#731237" stroke="#EB355E"/>
 <text x="541" y="285" text-anchor="middle" font-family="Segoe UI,DejaVu Sans,sans-serif" font-size="13" font-weight="800" fill="#EB355E">S</text>
 </g>
